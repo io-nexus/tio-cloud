@@ -1,10 +1,10 @@
-# tio-boot-cloud
+# tio-cloud
 
 为 tio-boot 应用提供微服务能力：
 
-- **tio-boot-cloud-commons**：服务实例、发现与注册接口、负载均衡（轮询、加权随机、按实例元数据灰度）、远程配置合并与变更通知、按服务名调用的 `ServiceClient`（失败自动换实例、请求头透传）。
-- **tio-boot-cloud-nacos**：注册到 Nacos、从 Nacos 发现服务、加载 Nacos 配置并热更新。
-- **tio-boot-cloud-gateway**：API 网关，路由（Path、Method、Header、Query、Host、RemoteAddr）、过滤器（StripPrefix、PrefixPath、RewritePath、SetPath、请求头与响应头）、全局过滤器（CORS、Trace Id、自定义鉴权），HTTP、SSE 流式响应和 WebSocket 都按服务名负载均衡转发，路由可放在 Nacos 中热更新。
+- **tio-cloud-commons**：服务实例、发现与注册接口、负载均衡（轮询、加权随机、按实例元数据灰度）、远程配置合并与变更通知、按服务名调用的 `ServiceClient`（失败自动换实例、请求头透传）。
+- **tio-cloud-nacos**：注册到 Nacos、从 Nacos 发现服务、加载 Nacos 配置并热更新。
+- **tio-cloud-gateway**：API 网关，路由（Path、Method、Header、Query、Host、RemoteAddr）、过滤器（StripPrefix、PrefixPath、RewritePath、SetPath、请求头与响应头）、全局过滤器（CORS、Trace Id、自定义鉴权），HTTP、SSE 流式响应和 WebSocket 都按服务名负载均衡转发，路由可放在 Nacos 中热更新。
 
 ## 构建
 

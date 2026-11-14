@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
   <parent>
     <groupId>nexus.io</groupId>
-    <artifactId>tio-boot-cloud-examples</artifactId>
+    <artifactId>tio-cloud-examples</artifactId>
     <version>1.0.0</version>
   </parent>
   <artifactId>demo-provider</artifactId>
@@ -16,7 +16,7 @@
   <dependencies>
     <dependency>
       <groupId>nexus.io</groupId>
-      <artifactId>tio-boot-cloud-nacos</artifactId>
+      <artifactId>tio-cloud-nacos</artifactId>
     </dependency>
     <dependency>
       <groupId>nexus.io</groupId>

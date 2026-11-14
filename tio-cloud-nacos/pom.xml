@@ -4,17 +4,17 @@
   <modelVersion>4.0.0</modelVersion>
   <parent>
     <groupId>nexus.io</groupId>
-    <artifactId>tio-boot-cloud</artifactId>
+    <artifactId>tio-cloud</artifactId>
     <version>${revision}</version>
   </parent>
-  <artifactId>tio-boot-cloud-nacos</artifactId>
+  <artifactId>tio-cloud-nacos</artifactId>
   <name>${project.artifactId}</name>
   <description>Nacos service registration, discovery and configuration for tio-boot</description>
 
   <dependencies>
     <dependency>
       <groupId>nexus.io</groupId>
-      <artifactId>tio-boot-cloud-commons</artifactId>
+      <artifactId>tio-cloud-commons</artifactId>
     </dependency>
     <dependency>
       <groupId>com.alibaba.nacos</groupId>

@@ -3,17 +3,17 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>nexus.io</groupId>
-  <artifactId>tio-boot-cloud</artifactId>
+  <artifactId>tio-cloud</artifactId>
   <version>${revision}</version>
   <packaging>pom</packaging>
   <name>${project.artifactId}</name>
   <description>Service registry, discovery, configuration, load-balanced calls and gateway for tio-boot</description>
-  <url>https://github.com/litongjava/tio-boot-cloud</url>
+  <url>https://github.com/litongjava/tio-cloud</url>
 
   <modules>
-    <module>tio-boot-cloud-commons</module>
-    <module>tio-boot-cloud-nacos</module>
-    <module>tio-boot-cloud-gateway</module>
+    <module>tio-cloud-commons</module>
+    <module>tio-cloud-nacos</module>
+    <module>tio-cloud-gateway</module>
   </modules>
 
   <properties>
@@ -40,12 +40,12 @@
       </dependency>
       <dependency>
         <groupId>nexus.io</groupId>
-        <artifactId>tio-boot-cloud-commons</artifactId>
+        <artifactId>tio-cloud-commons</artifactId>
         <version>${revision}</version>
       </dependency>
       <dependency>
         <groupId>nexus.io</groupId>
-        <artifactId>tio-boot-cloud-nacos</artifactId>
+        <artifactId>tio-cloud-nacos</artifactId>
         <version>${revision}</version>
       </dependency>
       <dependency>
@@ -104,9 +104,9 @@
   </developers>
 
   <scm>
-    <connection>scm:git:git@github.com:litongjava/tio-boot-cloud.git</connection>
-    <developerConnection>scm:git:git@github.com:litongjava/tio-boot-cloud.git</developerConnection>
-    <url>git@github.com:litongjava/tio-boot-cloud.git</url>
+    <connection>scm:git:git@github.com:litongjava/tio-cloud.git</connection>
+    <developerConnection>scm:git:git@github.com:litongjava/tio-cloud.git</developerConnection>
+    <url>git@github.com:litongjava/tio-cloud.git</url>
   </scm>
 
   <build>

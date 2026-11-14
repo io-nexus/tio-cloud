@@ -4,17 +4,17 @@
   <modelVersion>4.0.0</modelVersion>
   <parent>
     <groupId>nexus.io</groupId>
-    <artifactId>tio-boot-cloud</artifactId>
+    <artifactId>tio-cloud</artifactId>
     <version>${revision}</version>
   </parent>
-  <artifactId>tio-boot-cloud-gateway</artifactId>
+  <artifactId>tio-cloud-gateway</artifactId>
   <name>${project.artifactId}</name>
   <description>API gateway for tio-boot: routes, filters, load-balanced HTTP, SSE and WebSocket proxying</description>
 
   <dependencies>
     <dependency>
       <groupId>nexus.io</groupId>
-      <artifactId>tio-boot-cloud-commons</artifactId>
+      <artifactId>tio-cloud-commons</artifactId>
     </dependency>
     <dependency>
       <groupId>junit</groupId>
