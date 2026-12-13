@@ -8,7 +8,7 @@
   <packaging>pom</packaging>
   <name>${project.artifactId}</name>
   <description>Service registry, discovery, configuration, load-balanced calls and gateway for tio-boot</description>
-  <url>https://github.com/litongjava/tio-cloud</url>
+  <url>https://github.com/io-nexus/tio-cloud</url>
 
   <modules>
     <module>tio-cloud-commons</module>
@@ -104,9 +104,9 @@
   </developers>
 
   <scm>
-    <connection>scm:git:git@github.com:litongjava/tio-cloud.git</connection>
-    <developerConnection>scm:git:git@github.com:litongjava/tio-cloud.git</developerConnection>
-    <url>git@github.com:litongjava/tio-cloud.git</url>
+    <connection>scm:git:git@github.com:io-nexus/tio-cloud.git</connection>
+    <developerConnection>scm:git:git@github.com:io-nexus/tio-cloud.git</developerConnection>
+    <url>git@github.com:io-nexus/tio-cloud.git</url>
   </scm>
 
   <build>
