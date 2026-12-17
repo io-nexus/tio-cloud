@@ -10,7 +10,7 @@
   <artifactId>demo-gateway</artifactId>
 
   <properties>
-    <main.class>nexus.io.tio.boot.cloud.demo.gateway.GatewayApp</main.class>
+    <main.class>nexus.io.tio.cloud.demo.gateway.GatewayApp</main.class>
   </properties>
 
   <dependencies>

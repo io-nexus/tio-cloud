@@ -10,7 +10,7 @@
   <artifactId>demo-provider</artifactId>
 
   <properties>
-    <main.class>nexus.io.tio.boot.cloud.demo.provider.ProviderApp</main.class>
+    <main.class>nexus.io.tio.cloud.demo.provider.ProviderApp</main.class>
   </properties>
 
   <dependencies>

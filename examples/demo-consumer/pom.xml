@@ -10,7 +10,7 @@
   <artifactId>demo-consumer</artifactId>
 
   <properties>
-    <main.class>nexus.io.tio.boot.cloud.demo.consumer.ConsumerApp</main.class>
+    <main.class>nexus.io.tio.cloud.demo.consumer.ConsumerApp</main.class>
   </properties>
 
   <dependencies>
