@@ -92,4 +92,4 @@ class Products {
 
 入口过滤器应先用 `TrustedHeaders.clear(exchange, names)` 清除外部传入的内部身份头，认证通过后再用 `TrustedHeaders.replace(exchange, name, value)` 写入可信值。`OnlineRoutes.find(locator)` 只返回能从服务发现获取实例的负载均衡路由，不是对所有后端的主动健康检查。
 
-完整说明见 [tio-boot 文档的 cloud 章节](https://tio-boot.com/zh/77_tio-cloud/)。
+完整说明见 [tio-boot 文档的 cloud 章节](https://tio-boot.com/zh/78_tio-cloud/)。
