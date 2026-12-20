@@ -12,6 +12,7 @@
 
   <modules>
     <module>tio-cloud-commons</module>
+    <module>tio-cloud-rpc</module>
     <module>tio-cloud-nacos</module>
     <module>tio-cloud-gateway</module>
   </modules>
@@ -41,6 +42,11 @@
       <dependency>
         <groupId>nexus.io</groupId>
         <artifactId>tio-cloud-commons</artifactId>
+        <version>${revision}</version>
+      </dependency>
+      <dependency>
+        <groupId>nexus.io</groupId>
+        <artifactId>tio-cloud-rpc</artifactId>
         <version>${revision}</version>
       </dependency>
       <dependency>

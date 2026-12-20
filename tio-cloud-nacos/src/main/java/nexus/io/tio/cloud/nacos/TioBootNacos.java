@@ -1,5 +1,8 @@
 package nexus.io.tio.cloud.nacos;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -8,6 +11,7 @@ import com.alibaba.nacos.api.config.ConfigService;
 import com.alibaba.nacos.api.exception.NacosException;
 import com.alibaba.nacos.api.naming.NamingService;
 
+import nexus.io.tio.boot.module.GenericModule;
 import nexus.io.tio.cloud.CloudContext;
 import nexus.io.tio.cloud.loadbalancer.LoadBalancers;
 import nexus.io.tio.boot.server.TioBootServer;
@@ -52,6 +56,32 @@ public class TioBootNacos {
       return;
     }
     new NacosConfigLoader(configService()).load();
+  }
+
+  /** Use module names in declaration order unless discovery names are configured. */
+  public static void startModules(GenericModule... modules) {
+    List<String> names = new ArrayList<>();
+    for (GenericModule module : modules) {
+      names.add(module.serviceName());
+    }
+    startServices(names);
+  }
+
+  public static synchronized void startServices(List<String> names) {
+    loadConfig();
+    List<String> services = new ArrayList<>();
+    for (String name : names) {
+      if (name != null && !name.trim().isEmpty() && !services.contains(name.trim())) {
+        services.add(name.trim());
+      }
+    }
+    if (!services.isEmpty() && EnvUtils.get(NacosProperties.DISCOVERY_SERVICE) == null) {
+      EnvUtils.setDefault(NacosProperties.DISCOVERY_SERVICE, services.get(0));
+      if (services.size() > 1 && EnvUtils.get(NacosProperties.DISCOVERY_EXTRA_SERVICES) == null) {
+        EnvUtils.setDefault(NacosProperties.DISCOVERY_EXTRA_SERVICES, String.join(",", services.subList(1, services.size())));
+      }
+    }
+    start();
   }
 
   /**
